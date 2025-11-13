@@ -1,0 +1,6 @@
+{
+  "order_id": "id",
+  "customer": "customer_name",
+  "amount": "total",
+  "date": "order_date"
+}
