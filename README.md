@@ -30,6 +30,7 @@ mapper.py transforms CSV → JSON
 Missing required fields are added into an errors section
 
 🔧 Setup & Run Instructions
+
 1️⃣ Install Python
 
 Make sure Python is installed:
@@ -48,13 +49,19 @@ or
 py mapper.py
 
 📝 Sample Input Files
+
 orders.csv
+
 order_id,customer,amount,date
+
 1001,Alice,250,2025-10-01
+
 1002,Bob,,2025-10-02
+
 1003,Charlie,125,2025-10-03
 
 mapping.json
+
 {
   "order_id": "id",
   "customer": "customer_name",
@@ -63,12 +70,14 @@ mapping.json
 }
 
 📤 Sample Output (output.json)
+
 {
   "data": [
     {"id": "1001", "customer_name": "Alice", "total": "250", "order_date": "2025-10-01"},
     {"id": "1002", "customer_name": "Bob", "total": "", "order_date": "2025-10-02"},
     {"id": "1003", "customer_name": "Charlie", "total": "125", "order_date": "2025-10-03"}
   ],
+  
   "errors": [
     {
       "row": 3,
